@@ -1,0 +1,4 @@
+### Welcome to the stock-pred-cos30018 wiki!
+Looking forward to your feedback 
+**Setup.py pdf: **
+* [setup.py report.pdf](https://github.com/user-attachments/files/16555061/setup.py.report.pdf)
