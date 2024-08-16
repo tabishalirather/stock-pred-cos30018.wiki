@@ -2,3 +2,8 @@
 Looking forward to your feedback 
 **Setup.py pdf: **
 * [setup.py report.pdf](https://github.com/user-attachments/files/16555061/setup.py.report.pdf)
+
+Report for P2: 
+[setup.py p2 report.pdf](https://github.com/user-attachments/files/16637505/setup.py.p2.report.pdf)
+
+
