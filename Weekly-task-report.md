@@ -8,3 +8,8 @@ Report for P2:
 [setup.py p2 report.pdf](https://github.com/user-attachments/files/16637505/setup.py.p2.report.pdf)
 
 
+Report Task B.2: Data processing 1
+
+[Task B.2 report.pdf](https://github.com/user-attachments/files/16728177/Task.B.2.report.pdf)
+
+
