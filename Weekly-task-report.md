@@ -12,6 +12,8 @@ Looking forward to your feedback
 # Submission 2:
 * Report Task B.2: Data processing 1
 [Task B.2 report.pdf](https://github.com/user-attachments/files/16728177/Task.B.2.report.pdf)
+* Report Task B.2: Data processing 1, version 2. Provided screenshots for different start and end dates. 
+[Task B.2 Task2, version 2.pdf](https://github.com/user-attachments/files/16884457/B.2.Task2.version.2.pdf)
 
 
 # Submission 3
