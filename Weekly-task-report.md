@@ -19,6 +19,8 @@ Looking forward to your feedback
 # Submission 3
 * Report Task B.2: Data processing 2
 [Data_processsing_2 report.pdf](https://github.com/user-attachments/files/16833310/Data_processsing_2.report.pdf)
+* Report Task B.2: Data processing 2, version 2: Explanation of how candlestick charts are realised, how the functions work and provided core code as well. 
+[Task B.2, Data Processing 2, Version 2.pdf](https://github.com/user-attachments/files/16884977/Task.B.2.Data.Processing.2.Version.2.pdf)
 
 # Submission 4
 * Report Task B.2: Machine Learning 1
