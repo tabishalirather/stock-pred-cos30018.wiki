@@ -18,3 +18,6 @@ Looking forward to your feedback
 * Report Task B.2: Data processing 2
 [Data_processsing_2 report.pdf](https://github.com/user-attachments/files/16833310/Data_processsing_2.report.pdf)
 
+# Submission 4
+* Report Task B.2: Machine Learning 1
+[B.2 ML 1.pdf](https://github.com/user-attachments/files/16883380/B.2.ML.1.pdf)
