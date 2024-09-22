@@ -28,4 +28,8 @@ Looking forward to your feedback
 * Report Task B.2: Task B.2: Machine Learning 1, Version 2: Explain the core functionality and attached screenshots of experiments with different parameters. 
 [Task B.2_ Machine Learning 1, Version 2.pdf](https://github.com/user-attachments/files/16885394/Task.B.2_.Machine.Learning.1.Version.2.pdf)
 
+# Submission 4
+* Report Task B.2: Machine Learning 2
+[Task B.2 Machine Learning 2.pdf](https://github.com/user-attachments/files/17089840/Task.B.2.Machine.Learning.2.pdf)
+
 
