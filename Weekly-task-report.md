@@ -17,19 +17,19 @@ Looking forward to your feedback
 
 
 # Submission 3
-* Report Task B.2: Data processing 2
+* Report Task B.3: Data processing 2
 [Data_processsing_2 report.pdf](https://github.com/user-attachments/files/16833310/Data_processsing_2.report.pdf)
-* Report Task B.2: Data processing 2, version 2: Explanation of how candlestick charts are realised, how the functions work and provided core code as well. 
-[Task B.2, Data Processing 2, Version 2.pdf](https://github.com/user-attachments/files/16884977/Task.B.2.Data.Processing.2.Version.2.pdf)
+* Report Task B.3: Data processing 2, version 2: Explanation of how candlestick charts are realised, how the functions work and provided core code as well. 
+[Task B.3, Data Processing 2, Version 2.pdf](https://github.com/user-attachments/files/16884977/Task.B.2.Data.Processing.2.Version.2.pdf)
 
 # Submission 4
-* Report Task B.2: Machine Learning 1
-[B.2 ML 1.pdf](https://github.com/user-attachments/files/16883380/B.2.ML.1.pdf)
-* Report Task B.2: Task B.2: Machine Learning 1, Version 2: Explain the core functionality and attached screenshots of experiments with different parameters. 
-[Task B.2_ Machine Learning 1, Version 2.pdf](https://github.com/user-attachments/files/16885394/Task.B.2_.Machine.Learning.1.Version.2.pdf)
+* Report Task B.4: Machine Learning 1
+[B.4 ML 1.pdf](https://github.com/user-attachments/files/16883380/B.2.ML.1.pdf)
+* Report Task B.4: Task B.2: Machine Learning 1, Version 2: Explain the core functionality and attached screenshots of experiments with different parameters. 
+[Task B.4_ Machine Learning 1, Version 2.pdf](https://github.com/user-attachments/files/16885394/Task.B.2_.Machine.Learning.1.Version.2.pdf)
 
 # Submission 4
-* Report Task B.2: Machine Learning 2
-[Task B.2 Machine Learning 2.pdf](https://github.com/user-attachments/files/17089840/Task.B.2.Machine.Learning.2.pdf)
+* Report Task B.5: Machine Learning 2
+[Task B.5 Machine Learning 2.pdf](https://github.com/user-attachments/files/17089840/Task.B.2.Machine.Learning.2.pdf)
 
 
