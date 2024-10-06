@@ -32,4 +32,7 @@ Looking forward to your feedback
 * Report Task B.5: Machine Learning 2
 [Task B.5 Machine Learning 2.pdf](https://github.com/user-attachments/files/17089840/Task.B.2.Machine.Learning.2.pdf)
 
+# Submission 6
+* Report Task B.6: Machine Learning 3
+[Machine Learning 3. Task B.6.pdf](https://github.com/user-attachments/files/17269528/Machine.Learning.3.Task.B.6.pdf)
 
